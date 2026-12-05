@@ -9,9 +9,10 @@ Plugin para **Paper 1.21+** que corrige vilas e estruturas "bugadas" (flutuando,
 
 Compara o terreno antes e depois do comando e, nas colunas onde a estrutura entrou:
 
-1. **Fundação** – preenche abaixo da construção até achar chão (terra/areia/pedra conforme o terreno; sobre água também).
-2. **Limpeza interna** – remove terreno, árvores, plantas e água que ficaram dentro das casas.
-3. **Limpeza acima** – remove terra/árvores até N blocos acima de prédios (caminhos não são afetados).
+1. **Ajuste de altura** – cada construção (blocos conectados) é descida ou subida até o chão, levando junto baús, placas e villagers.
+2. **Fundação** – preenche o que sobrar abaixo (poucos blocos) com terra, areia ou pedra conforme o terreno.
+3. **Limpeza interna** – remove terreno, árvores, plantas e água que ficaram dentro das casas.
+4. **Limpeza acima** – remove terra/árvores até N blocos acima de prédios (caminhos não são afetados).
 
 ## Instalação
 

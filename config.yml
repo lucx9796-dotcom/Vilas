@@ -1,0 +1,56 @@
+# VillageFit - config
+
+# Liga/desliga o plugin (tambem: /villagefit toggle)
+enabled: true
+
+# Avisar quem rodou o comando quando terminar
+notify: true
+
+# Blocos alterados por tick (evita lag em vilas grandes)
+blocks-per-tick: 20000
+# Limite de seguranca de blocos por colagem
+max-blocks: 400000
+
+# Altura da area analisada ao redor do ponto de colagem
+vertical-below: 48
+vertical-above: 64
+
+# Ajuste de altura: cada construcao (blocos conectados) eh descida/subida ate o chao
+snap:
+  enabled: true
+  # so move se estiver mais de N blocos fora do chao (abaixo disso so faz fundacao)
+  threshold: 2
+  # permite subir construcoes enterradas
+  allow-up: true
+  # ignora grupos de blocos menores que isso (postes, cercas soltas)
+  min-size: 20
+
+# Fundacao: ate quantos blocos para baixo preencher sob a construcao (depois do ajuste)
+max-fill-depth: 6
+# Se nao achar chao dentro do limite, preenche mesmo assim?
+fill-even-if-no-ground: false
+
+# Remove terreno/arvores/agua que ficaram DENTRO das construcoes
+clear-interior: true
+# Remove terreno/arvores ate N blocos ACIMA de predios (0 = desliga)
+clear-above: 8
+
+# /place vanilla
+place:
+  enabled: true
+  # modos tratados: structure, template, jigsaw (feature nao eh recomendado)
+  modes: [structure, template, jigsaw]
+  radius: 96
+  delay-ticks: 2
+  retries: 0
+
+# WorldEdit / FastAsyncWorldEdit (rodam na posicao do jogador)
+worldedit:
+  enabled: true
+  # comandos (sem as barras). Aceita "comando" ou "comando subcomando"
+  commands: [paste, structure, "schem paste", "schematic paste"]
+  radius: 64
+  # espera antes de analisar (FAWE cola de forma assincrona)
+  delay-ticks: 20
+  # se nada mudou ainda, tenta de novo a cada 1s por N vezes
+  retries: 10
