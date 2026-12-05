@@ -1,0 +1,14 @@
+name: VillageFit
+version: ${project.version}
+main: dev.villagefit.VillageFitPlugin
+api-version: "1.21"
+description: Adapta vilas e estruturas ao terreno apos /place e comandos de paste do WorldEdit.
+softdepend: [WorldEdit, FastAsyncWorldEdit]
+commands:
+  villagefit:
+    description: Comandos do VillageFit
+    usage: /villagefit <reload|toggle>
+    permission: villagefit.admin
+permissions:
+  villagefit.admin:
+    default: op
